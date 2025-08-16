@@ -3,6 +3,7 @@
 |Apple iPhone 6s||||||||
 |Apple iPhone 12||||||||
 |Apple iPhone 13 mini|iOS 18.6|Firefox|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:x:|
+|Apple iPhone 13 mini|iOS 18.6|Safari||||||
 |Apple iPhone 15 Pro||||||||
 |Google Pixel 8||||||||
 
