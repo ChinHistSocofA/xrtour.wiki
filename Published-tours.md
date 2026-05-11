@@ -45,3 +45,6 @@ https://oakland.xrtour.org/lincoln
 
 Pacific Renaissance Plaza  
 https://oakland.xrtour.org/prp
+
+Oroville Chinese Temple  
+https://oroville.xrtour.org/chinese-temple
