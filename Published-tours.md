@@ -48,3 +48,10 @@ https://oakland.xrtour.org/prp
 
 Oroville Chinese Temple  
 https://oroville.xrtour.org/chinese-temple
+
+"Chinese Section" 19th Century Chinese American Cemetery  
+https://redbluffchew.xrtour.org/cemetery
+
+Historic Chinatown - The last steamboat stop  
+https://redbluffchew.xrtour.org/Historic-Chinatown
+
