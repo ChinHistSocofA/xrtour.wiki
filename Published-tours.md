@@ -36,3 +36,12 @@ https://monterey.xrtour.org/fishingvillage
 
 Point Lobos Chinese Whaling Cabin  
 https://monterey.xrtour.org/pointlobos
+
+Chinese American Citizens Alliance  
+https://oakland.xrtour.org/caca
+
+Lincoln Square  
+https://oakland.xrtour.org/lincoln  
+
+Pacific Renaissance Plaza  
+https://oakland.xrtour.org/prp
