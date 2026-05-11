@@ -34,5 +34,5 @@ https://hanford.xrtour.org/temple
 Monterey Chinese Fishing Village  
 https://monterey.xrtour.org/fishingvillage
 
-Point Lobos Chinese Whaling Cabin
 Point Lobos Chinese Whaling Cabin  
+https://monterey.xrtour.org/pointlobos
